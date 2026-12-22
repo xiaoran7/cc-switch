@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Pin GitHub Actions to full commit SHAs and keep version hints for dependency updates.
+
 - README documents the end of maintenance, links to the original upstream, and summarizes the Tailnet HTTPS customization.
 
 ## [4.0.24] - 2026-11-01
